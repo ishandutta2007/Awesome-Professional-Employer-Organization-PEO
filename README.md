@@ -13,7 +13,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Professional-Employer-Organization-PEO?style=flat-square)
+![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Professional-Employer-Organization-PEO?style=flat-square)
 ![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Professional-Employer-Organization-PEO?style=flat-square)
 ![GitHub issues](https://img.shields.io/github/issues/ishandutta2007/Awesome-Professional-Employer-Organization-PEO?style=flat-square)
 ![GitHub license](https://img.shields.io/github/license/ishandutta2007/Awesome-Professional-Employer-Organization-PEO?style=flat-square)
@@ -71,7 +71,7 @@ The **PEO (Professional Employer Organization) market** is estimated at **$250�
 
 ## Open-Source GitHub Projects 💻
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|--------|---------|-------------|
 | **[Frappe HR](https://github.com/frappe/hrms)** | [![Stars](https://img.shields.io/github/stars/frappe/hrms?style=social)](https://github.com/frappe/hrms/stargazers) | GPLv3 | Open-source HR and payroll software with 13+ modules: employee lifecycle, onboarding, leave, attendance (geolocation check-in), expense claims, performance management, payroll and taxation, and mobile app. Built on Frappe Framework (Python/JS) with Frappe UI (Vue). Integrates with ERPNext accounting. **Self-hosted free; cloud from $50/month.** |
 | **[Horilla HR](https://github.com/horilla/horilla-hr)** | [![Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social)](https://github.com/horilla/horilla-hr/stargazers) | LGPL-2.1 | Mature open-source HRMS with recruitment, onboarding, attendance, leave, payroll, performance, assets, and helpdesk in one Django application. **Multi-tenant support** via Docker deployment; self-hosted. Payroll includes automated salary processing, tax calculations, and compliance. REST API, LDAP, Google Meet, Google Drive backup, WhatsApp integrations. |
@@ -80,11 +80,11 @@ The **PEO (Professional Employer Organization) market** is estimated at **$250�
 | **[HR Cloud](https://github.com/blazordevlab/hrcloud)** | [![Stars](https://img.shields.io/github/stars/blazordevlab/hrcloud?style=social)](https://github.com/blazordevlab/hrcloud/stargazers) | MIT | **Multi-party HR service platform** explicitly designed for **labor outsourcing**—employer portal, supplier management, and HR administration in a closed-loop solution. Features **automated monthly billing statements** tied to attendance data, work hours calculation, multi-organization support, employment demand planning, and audit trails. **Technology**: Blazor Server, .NET 10, Entity Framework Core 10; Docker Compose deployment. |
 | **[Open-HR](https://github.com/ishandutta2007/open-hr)** | [![Stars](https://img.shields.io/github/stars/ishandutta2007/open-hr?style=social)](https://github.com/ishandutta2007/open-hr/stargazers) | MIT | MIT-licensed, AI-powered HR and payroll platform explicitly positioned as an **open-source equivalent of Deel, Rippling, ADP, Remote, Papaya Global, Gusto, and Oyster HR**. Core features include global payroll (multi-currency, automated tax calculations, compliance), benefits administration, hiring/onboarding, time and attendance, employee management, and compliance/security. **Status**: Pre-launch—roadmap targets Q1 2026 for core payroll and employee management, Q2 2026 for benefits and time/attendance, Q3 2026 for AI features, Q4 2026 for country expansion. |
 
-*Sorted by GitHub stars descending. Star badges link to each repository's stargazers page.*
+*Sorted by GitHub_Stars descending. Stars_Badges link to each repository's stargazers page.*
 
 ### Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|--------|---------|-------------|
 | **[Sentrifugo](https://github.com/sentrifugo/sentrifugo)** | [![Stars](https://img.shields.io/github/stars/sentrifugo/sentrifugo?style=social)](https://github.com/sentrifugo/sentrifugo/stargazers) | GPLv3 | Open-source HRMS with employee directory, leave, performance, recruitment, onboarding, and reporting. PHP/MySQL based, self-hosted. |
 | **[OrangeHRM](https://github.com/orangehrm/orangehrm)** | [![Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social)](https://github.com/orangehrm/orangehrm/stargazers) | GPLv2 | Popular open-source HRM with personnel information, leave, time, recruitment, performance, and PIM modules. Community edition free. |
